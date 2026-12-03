@@ -24,7 +24,7 @@
     "prettier": "3.10.1",
     "serverless": "3.40.0",
     "serverless-esbuild": "1.59.4",
-    "typescript": "6.0.3"
+    "typescript": "7.0.2"
   },
   "dependencies": {
     "@aws-sdk/client-cloudformation": "3.1183.0",
