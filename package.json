@@ -14,16 +14,16 @@
   },
   "devDependencies": {
     "@tsconfig/node26": "26.0.2",
-    "@types/aws-lambda": "8.10.161",
+    "@types/aws-lambda": "8.10.164",
     "@types/memoizee": "0.4.12",
     "@types/node": "26.6.11",
     "@types/wordfilter": "0.2.2",
-    "esbuild": "0.28.1",
+    "esbuild": "0.28.2",
     "husky": "9.1.7",
-    "lint-staged": "17.0.5",
-    "prettier": "3.8.3",
+    "lint-staged": "17.6.3",
+    "prettier": "3.10.1",
     "serverless": "3.40.0",
-    "serverless-esbuild": "1.57.2",
+    "serverless-esbuild": "1.59.4",
     "typescript": "6.0.3"
   },
   "dependencies": {
